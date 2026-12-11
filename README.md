@@ -1,69 +1,129 @@
-# COSC369-Final-Project
-Final Project for Software Engineering
-# COSC 369 Final – Question 5: Professor Schedule Q&A System
+# COSC 369 Software Engineering I – Final Project
 
-This is the final project's Question 5, built on top of my midterm project.
-The midterm C program still generates the teaching and office-hours schedules.
-The new question-and-answer system learns facts and rules from the course
-syllabus and the class schedule, trains on example questions, and then answers
-questions about a professor's schedule in plain English.
+**V. Stiles** · Bowie State University · Fall 2026
 
-## Files (in `final_q5/`)
+This project classifies integers by their prime factorisation using four
+different approaches (Questions 1–4), and extends my midterm project into a
+question-and-answer system about professor schedules (Question 5).
 
-| File | What it is |
+All four integer implementations use the same 15 test integers so their
+results can be compared:
+7, 12, 15, 16, 27, 30, 36, 42, 49, 60, 66, 70, 77, 105, 121
+
+## Repository structure
+
+| Folder | Contents |
 |---|---|
-| `qa_system.py` | The question-and-answer program |
-| `syllabus.txt` | Input 1: the real COSC 369 syllabus (unstructured text) |
-| `classes.txt` | Input 2: the class schedule, in the midterm's format (structured) |
-| `train_questions.txt` | Training data set: 55 questions labeled with their question type |
-| `test_questions.txt` | Test data set: 21 new questions with their expected answers |
-| `knowledge.pl` | *Created when the program runs:* the Prolog facts and rules it learned |
-| `q5_output.txt` | *Created by `make qa`:* the full test results |
+| `q1_prolog/` | Question 1: Prolog classification (`integers.pl`) |
+| `q2_datalog/` | Question 2: Datalog classification (`integers.lp`, `run_datalog.py`) |
+| `q3_neo4j/` | Question 3: Neo4j graph and Cypher queries (`integers.cypher`) |
+| `q4_popper/` | Question 4: Popper learning the rules from examples (`popper_integers.py`) |
+| `q5_midterm_qa/` | Question 5: my midterm project plus the Q&A system in `final_q5/` |
+| `screenshots/` | Evidence that each implementation was run |
 
-The two input files are stored locally, so the system runs without an
-internet connection and gives the same results every time.
+## Expected results (all four integer implementations)
 
-## Requirements
+| Classification | Integers |
+|---|---|
+| Prime | 7 |
+| Prime power | 7, 16, 27, 49, 121 |
+| Semiprime | 15, 49, 77, 121 |
+| Sphenic | 30, 42, 66, 70, 105 |
+| Square-free | 7, 15, 30, 42, 66, 70, 77, 105 |
+| None of these | 12, 36, 60 |
 
-- `gcc` and `make` (for the midterm C program)
-- Python 3 (no extra packages needed)
-- SWI-Prolog (the `swipl` command)
+Integers in more than one class: 7, 15, 30, 42, 49, 66, 70, 77, 105, 121
 
-On Ubuntu:
+---
+
+## Question 1 – Prolog
+
+**Requires:** SWI-Prolog (`sudo apt install swi-prolog`)
+
 ```
-sudo apt install build-essential python3 swi-prolog
+cd q1_prolog
+swipl integers.pl
+?- show_table.
+?- classify(49, Group).
+?- members_of(sphenic, Numbers).
+?- halt.
 ```
 
-## How to run
+## Question 2 – Datalog
 
-From the midterm project folder:
+**Requires:** Python 3 and clingo, installed in a virtual environment:
+```
+python3 -m venv ~/dlenv
+~/dlenv/bin/pip install clingo
+```
+
+**Run:**
+```
+cd q2_datalog
+~/dlenv/bin/python -m clingo integers.lp
+~/dlenv/bin/python run_datalog.py
+~/dlenv/bin/python run_datalog.py sphenic
+```
+
+## Question 3 – Neo4j
+
+**Requires:** a free Neo4j AuraDB instance (https://console.neo4j.io), with nothing to install.
+
+1. Create a free instance and open the **Query** tool.
+2. Run each step of `q3_neo4j/integers.cypher` one at a time:
+   - Step 1 creates the Integer and Prime nodes and the `HAS_FACTOR` relationships
+   - Step 2 creates the Category nodes
+   - Step 3 runs the five classification queries
+   - Step 4 shows the results as tables
+   - Step 5 shows a graph of five integers (switch the result to the **Graph** view)
+
+## Question 4 – Popper
+
+**Requires:** run on an AWS EC2 Ubuntu 24.04 instance with:
+- SWI-Prolog 9.2 or newer:
+```
+  sudo add-apt-repository ppa:swi-prolog/stable
+  sudo apt install swi-prolog-nox
+```
+- `uv` (https://docs.astral.sh/uv/)
+- Popper: `git clone https://github.com/logic-and-learning-lab/Popper.git`
+
+**Run** (copy `popper_integers.py` into the Popper folder first):
+```
+cd ~/Popper
+uv python pin 3.14
+python3 popper_integers.py
+```
+
+The script writes Popper's input files (`bk.pl`, `bias.pl`, `exs.pl`) for
+prime_power, semiprime and sphenic, runs Popper on each, and tests the learned
+rule on 115 integers Popper never saw. Popper's ortools dependency does not
+support Python 3.15 yet, so Python 3.14 is pinned.
+
+## Question 5 – Midterm revisited: professor schedule Q&A system
+
+**Requires:** `gcc`, `make`, Python 3 and SWI-Prolog
 
 ```
+cd q5_midterm_qa
 make qa
 ```
 
-This builds the C program and static library, runs the midterm schedule
-program, then runs the Q&A system, which:
-
-1. **Learns facts** from `syllabus.txt` and `classes.txt` and saves them in `knowledge.pl`
-2. **Trains** on `train_questions.txt`
-3. **Tests** itself on `test_questions.txt` and prints the score
-
-To type your own questions:
+This builds the midterm C program and static library, runs the schedule
+generator, then runs the Q&A system, which learns facts from the syllabus and
+class schedule, trains on `train_questions.txt`, and scores itself on
+`test_questions.txt` (20/21 correct). To ask your own questions:
 
 ```
 cd final_q5
 python3 qa_system.py ask
 ```
 
-Type `quit` to stop.
+See `q5_midterm_qa/final_q5/README.md` for details.
 
-## Example questions
+---
 
-- Who teaches COSC 369?
-- When are Dr. Tankeh's office hours?
-- Where is Dr. Tankeh's office?
-- What days does Dr. Smith teach?
-- Who has office hours on Tuesday?
-- Can I visit Dr. Tankeh on Thursday?
-- Is
+## Use of AI tools
+
+I used Claude (Anthropic) to help write and test code and to help draft
+documentation. I ran every implementation myself and checked the results.
