@@ -119,11 +119,4 @@ cd final_q5
 python3 qa_system.py ask
 ```
 
-See `q5_midterm_qa/final_q5/README.md` for details.
-
----
-
-## Use of AI tools
-
-I used Claude (Anthropic) to help write and test code and to help draft
-documentation. I ran every implementation myself and checked the results.
+See `q5_midterm_qa/final_q5/README.md` for details
