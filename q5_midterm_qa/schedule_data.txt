@@ -1,0 +1,8 @@
+Dr.Thomas|Computer Science|CLASS|COSC208 (Discrete Structures)|Wednesday 5:00 PM to 7:30 PM|CS300
+Dr.Thomas|Computer Science|CLASS|COSC214 (Data and Algorithms)|Monday & Wednesday 11:00 AM to 1:15 PM|CS330
+Dr.Thomas|Computer Science|OFFICE|Monday & Wednesday|1:15 PM to 3:15 PM|CS201
+Dr.Smith|English|CLASS|ENG364 (Tech Writing I)|Tuesday & Thursday 9:30 AM to 10:45 AM|L100
+Dr.Smith|English|CLASS|ENG365 (Tech Writing II)|Tuesday & Thursday 11:00 AM to 12:15 PM|L200
+Dr.Smith|English|OFFICE|Tuesday & Thursday|12:15 PM to 1:45 PM|L105
+Dr.Jones|Math|CLASS|MATH220 (Calculus)|Monday & Wednesday 9:30 AM to 10:45 AM|MATH100
+Dr.Jones|Math|OFFICE|Monday & Wednesday|10:45 AM to 11:45 AM|MAT110

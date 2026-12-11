@@ -1,0 +1,56 @@
+# Training set: question | question type
+Who teaches COSC214? | who_teaches
+Who is the instructor for MATH220? | who_teaches
+Which professor teaches ENG364? | who_teaches
+Who is teaching COSC330 this semester? | who_teaches
+Tell me the lecturer for COSC631. | who_teaches
+What courses does Dr. Thomas teach? | courses_of
+Which classes is Dr. Tankeh teaching? | courses_of
+List the courses taught by Dr. Jones. | courses_of
+What does Dr. Smith teach? | courses_of
+Which classes does Tankeh have? | courses_of
+When are Dr. Tankeh's office hours? | office_hours
+What are the professor Tankeh office hours? | office_hours
+When does Dr. Jones hold office hours? | office_hours
+What time can I meet Dr. Tankeh in office hours? | office_hours
+Office hours for Smith? | office_hours
+Where is Dr. Tankeh's office? | office_room
+What room is Dr. Tankeh's office in? | office_room
+Where is the office of Dr. Jones? | office_room
+Which office does Tankeh use? | office_room
+Where can I find Dr. Tankeh's office? | office_room
+Where does COSC214 meet? | course_room
+What room is MATH220 in? | course_room
+Which room is COSC369 held in? | course_room
+Where is the COSC631 classroom? | course_room
+Location of ENG365? | course_room
+When does COSC369 meet? | course_time
+What time is MATH220? | course_time
+What days does COSC330 meet? | course_time
+When is the COSC631 class? | course_time
+What is the schedule for ENG365? | course_time
+What days does Dr. Tankeh teach? | teaching_days
+Which days is Dr. Smith in class? | teaching_days
+On what days does Jones teach? | teaching_days
+What days of the week does Dr. Tankeh have classes? | teaching_days
+Which days does Dr. Thomas lecture? | teaching_days
+Who has office hours on Monday? | who_office_day
+Which professors hold office hours on Tuesday? | who_office_day
+Who is available for office hours on Wednesday? | who_office_day
+Are there any office hours on Thursday? | who_office_day
+Which instructors have office hours on Friday? | who_office_day
+Can I visit Dr. Tankeh on Monday? | can_visit
+Is Dr. Tankeh available on Tuesday? | can_visit
+Can I see Dr. Jones on Friday? | can_visit
+Is it okay to stop by Dr. Tankeh's office on Thursday? | can_visit
+Can I meet with Tankeh on Wednesday? | can_visit
+Show me Dr. Tankeh's schedule. | full_schedule
+What is the full schedule for Dr. Thomas? | full_schedule
+Print the teaching and office hours schedule for Tankeh. | full_schedule
+Give me the complete weekly schedule of Dr. Smith. | full_schedule
+Display Dr. Jones's class schedule table. | full_schedule
+Is Dr. Tankeh busy on Tuesday at 10:00? | is_busy
+Is Dr. Thomas in class on Monday at 11:30? | is_busy
+Can I interrupt Dr. Tankeh on Wednesday at 6pm? | is_busy
+Is Tankeh teaching on Thursday at 9:45? | is_busy
+Is Dr. Smith free on Tuesday at 2pm? | is_busy

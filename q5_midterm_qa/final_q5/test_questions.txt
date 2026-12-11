@@ -1,0 +1,22 @@
+# Test set (questions not in the training set): question | expected type | text the answer must contain
+Who is the professor for COSC 369? | who_teaches | Dr.Tankeh
+Who lectures ENG365? | who_teaches | Dr.Smith
+What classes are taught by Dr. Tankeh? | courses_of | COSC330, COSC369, COSC631
+Which courses does Smith teach this term? | courses_of | ENG364, ENG365
+When can I go to Dr. Tankeh's office hours? | office_hours | Tuesday 10:45 AM to 1:00 PM
+What are the office hours of Appolo Tankeh? | office_hours | Thursday 10:45 AM to 1:00 PM
+In which room is Dr. Tankeh's office? | office_room | CS108
+Which room does COSC631 meet in? | course_room | CS313
+Where is MATH220 taught? | course_room | MATH100
+What time does COSC330 start? | course_time | Monday 9:30 AM to 10:45 AM
+When is Software Engineering I held? | course_time | Tuesday 9:30 AM to 10:45 AM
+What days is Dr. Tankeh teaching? | teaching_days | Monday, Tuesday, Wednesday, Thursday
+Who holds office hours on Thursday, and where? | who_office_day | Dr.Tankeh 10:45 AM to 1:00 PM in CS108
+Is anyone holding office hours on Friday? | who_office_day | No office hours
+Can I visit Dr. Tankeh on Tuesday? | can_visit | Yes
+Is Dr. Tankeh available on Monday? | can_visit | No
+Show the schedule for Dr. Tankeh. | full_schedule | COSC631 (Database Management)
+What is Dr. Thomas's weekly schedule? | full_schedule | COSC214 (Data and Algorithms)
+Is Dr. Tankeh busy on Thursday at 10:00? | is_busy | teaching COSC369 in CS108
+Is Dr. Tankeh in class on Tuesday at 11:30? | is_busy | office hours
+Is Dr. Tankeh busy on Wednesday at 5:30 pm? | is_busy | teaching COSC631

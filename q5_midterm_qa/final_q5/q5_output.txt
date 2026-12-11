@@ -1,0 +1,120 @@
+=== STEP 1: LEARN FACTS from syllabus.txt and classes.txt ===
+Learned 34 facts and wrote them to knowledge.pl
+Professors found: Dr.Jones, Dr.Smith, Dr.Tankeh, Dr.Thomas
+
+=== STEP 2: TRAIN on train_questions.txt ===
+Trained on 55 example questions, 11 question types, 75 different words
+
+=== STEP 3: TEST on questions the system never saw ===
+
+T1. Who is the professor for COSC 369?
+    type:   who_teaches     OK
+    answer: Dr.Tankeh   OK
+
+T2. Who lectures ENG365?
+    type:   who_teaches     OK
+    answer: Dr.Smith   OK
+
+T3. What classes are taught by Dr. Tankeh?
+    type:   courses_of      OK
+    answer: COSC330, COSC369, COSC631   OK
+
+T4. Which courses does Smith teach this term?
+    type:   courses_of      OK
+    answer: ENG364, ENG365   OK
+
+T5. When can I go to Dr. Tankeh's office hours?
+    type:   office_hours    OK
+    answer: Tuesday 10:45 AM to 1:00 PM, Thursday 10:45 AM to 1:00 PM   OK
+
+T6. What are the office hours of Appolo Tankeh?
+    type:   office_hours    OK
+    answer: Tuesday 10:45 AM to 1:00 PM, Thursday 10:45 AM to 1:00 PM   OK
+
+T7. In which room is Dr. Tankeh's office?
+    type:   office_room     OK
+    answer: CS108   OK
+
+T8. Which room does COSC631 meet in?
+    type:   course_room     OK
+    answer: CS313   OK
+
+T9. Where is MATH220 taught?
+    type:   course_room     OK
+    answer: MATH100   OK
+
+T10. What time does COSC330 start?
+    type:   course_time     OK
+    answer: Monday 9:30 AM to 10:45 AM, Wednesday 9:30 AM to 10:45 AM   OK
+
+T11. When is Software Engineering I held?
+    type:   office_hours    WRONG (expected course_time)
+    answer: Sorry, I need a prof in the question to answer that.   WRONG
+
+T12. What days is Dr. Tankeh teaching?
+    type:   teaching_days   OK
+    answer: Monday, Tuesday, Wednesday, Thursday   OK
+
+T13. Who holds office hours on Thursday, and where?
+    type:   who_office_day  OK
+    answer: Dr.Tankeh 10:45 AM to 1:00 PM in CS108   OK
+
+T14. Is anyone holding office hours on Friday?
+    type:   who_office_day  OK
+    answer: No office hours on Friday.   OK
+
+T15. Can I visit Dr. Tankeh on Tuesday?
+    type:   can_visit       OK
+    answer: Yes, during office hours 10:45 AM to 1:00 PM.   OK
+
+T16. Is Dr. Tankeh available on Monday?
+    type:   can_visit       OK
+    answer: No, Dr.Tankeh has no office hours on Monday.   OK
+
+T17. Show the schedule for Dr. Tankeh.
+    type:   full_schedule   OK
+    answer:
+      Dr.Tankeh
+      CLASS SCHEDULE
+      Course                            Times                                     Location
+      COSC330 (Systems Programming I)   Monday & Wednesday 9:30 AM to 10:45 AM    CS311
+      COSC369 (Software Engineering I)  Tuesday & Thursday 9:30 AM to 10:45 AM    CS108
+      COSC631 (Database Management)     Wednesday 5:00 PM to 7:30 PM              CS313
+      
+      OFFICE HOURS
+      Days                              Times                                     Location
+      Tuesday & Thursday                10:45 AM to 1:00 PM                       CS108
+      
+      NOTE: Instructors are not to be interrupted during class times.
+    OK
+
+T18. What is Dr. Thomas's weekly schedule?
+    type:   full_schedule   OK
+    answer:
+      Dr.Thomas
+      CLASS SCHEDULE
+      Course                            Times                                     Location
+      COSC208 (Discrete Structures)     Wednesday 5:00 PM to 7:30 PM              CS300
+      COSC214 (Data and Algorithms)     Monday & Wednesday 11:00 AM to 1:15 PM    CS330
+      
+      OFFICE HOURS
+      No office hours are listed.
+      
+      NOTE: Instructors are not to be interrupted during class times.
+    OK
+
+T19. Is Dr. Tankeh busy on Thursday at 10:00?
+    type:   is_busy         OK
+    answer: Yes. Dr.Tankeh is teaching COSC369 in CS108 from 9:30 AM to 10:45 AM. Instructors are not to be interrupted during class times.   OK
+
+T20. Is Dr. Tankeh in class on Tuesday at 11:30?
+    type:   is_busy         OK
+    answer: No. Dr.Tankeh has office hours from 10:45 AM to 1:00 PM, so you can visit.   OK
+
+T21. Is Dr. Tankeh busy on Wednesday at 5:30 pm?
+    type:   is_busy         OK
+    answer: Yes. Dr.Tankeh is teaching COSC631 in CS313 from 5:00 PM to 7:30 PM. Instructors are not to be interrupted during class times.   OK
+
+=== RESULTS ===
+Question type correct: 20/21 (95%)
+Answer correct:        20/21 (95%)
