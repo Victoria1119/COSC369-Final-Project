@@ -66,7 +66,7 @@ cd q2_datalog
 ## Question 3 – Neo4j
 
 **Requires:** a free Neo4j AuraDB instance (https://console.neo4j.io), with nothing to install.
-
+The Cypher script clears existing nodes and relationships before creating the graph. Run this script in a separate or empty Neo4j database to avoid deleting unrelated data.
 1. Create a free instance and open the **Query** tool.
 2. Run each step of `q3_neo4j/integers.cypher` one at a time:
    - Step 1 creates the Integer and Prime nodes and the `HAS_FACTOR` relationships
