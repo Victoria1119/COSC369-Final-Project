@@ -5,8 +5,8 @@
 ---
 This C program reads two input files, faculty.txt and classes.txt. It prints each professor's class schedule and assigns office hours that never overlap their classes.
 
-How to compile and run (CoCalc terminal)
-pip install python-docx openpyxl     # only needed once (needs internet)
+How to compile and run (Ubuntu)
+pip install python-docx openpyxl
 make
 
 make does everything in order:
