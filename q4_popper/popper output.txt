@@ -1,0 +1,15 @@
+============================================================
+Group: prime_power
+  Rule learned by Popper: prime_power(V0):- different_primes(V0,V1),one(V1).
+  Test integers in this group: [7, 16, 27, 49, 121]
+  Tested on 115 unseen numbers: 115 correct
+============================================================
+Group: semiprime
+  Rule learned by Popper: semiprime(V0):- all_primes(V0,V1),two(V1).
+  Test integers in this group: [15, 49, 77, 121]
+  Tested on 115 unseen numbers: 115 correct
+============================================================
+Group: sphenic
+  Rule learned by Popper: sphenic(V0):- all_primes(V0,V1),three(V1),different_primes(V0,V1).
+  Test integers in this group: [30, 42, 66, 70, 105]
+  Tested on 115 unseen numbers: 115 correct
