@@ -48,7 +48,7 @@ swipl integers.pl
 ```
 
 ## Question 2 – Datalog
-
+*I initially planned to use Soufflé, but due to technical issues on my computer, I used Clingo as an alternative while keeping the implementation limited to Datalog-style rules.
 **Requires:** Python 3 and clingo, installed in a virtual environment:
 ```
 python3 -m venv ~/dlenv
