@@ -1,0 +1,23 @@
+=== show_table ===
+7  ->  [prime,prime_power,square_free]
+12  ->  []
+15  ->  [semiprime,square_free]
+16  ->  [prime_power]
+27  ->  [prime_power]
+30  ->  [sphenic,square_free]
+36  ->  []
+42  ->  [sphenic,square_free]
+49  ->  [prime_power,semiprime]
+60  ->  []
+66  ->  [sphenic,square_free]
+70  ->  [sphenic,square_free]
+77  ->  [semiprime,square_free]
+105  ->  [sphenic,square_free]
+121  ->  [prime_power,semiprime]
+
+=== classify(49, Group) ===
+prime_power
+semiprime
+
+=== members_of(sphenic, Numbers) ===
+[30,42,66,70,105]
