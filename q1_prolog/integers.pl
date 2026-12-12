@@ -1,6 +1,6 @@
-% integers.pl - COSC 369 Final, Question 1 (Prolog)
+% integers.pl - Question 1 (Prolog)
 % Classifies integers as prime, prime power, semiprime, sphenic and square-free
-% using facts about their prime factorisation and rules based on two counts:
+% using facts about their prime factorization and rules based on two counts:
 % how many different primes a number has, and how many primes in total.
 %
 % Run:  swipl integers.pl
