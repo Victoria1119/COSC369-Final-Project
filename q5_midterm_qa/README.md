@@ -15,7 +15,7 @@ compiles each .c file into a .o file
 builds the static library libschedule.a from parser.o, scheduler.o and output.o
 links main.o with the library to make the program schedule
 runs ./schedule faculty.txt classes.txt
-runs python3 make_docs.py to make the Word and Excel files
+runs python3 make_schedule.py to make the Word and Excel files
 
 If the computer has no internet, pip install won't work. make still builds and runs the C program; the Python step prints "Missing libraries" and Make continues, because that line in the Makefile starts with -.
 
