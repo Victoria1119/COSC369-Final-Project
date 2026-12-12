@@ -1,3 +1,8 @@
+> **Final Project, Question 5:** This is my midterm project, extended for the final.
+> The new question-and-answer system is in `final_q5/`. Run it with `make qa`.
+> See `final_q5/README.md` for details.
+
+---
 This C program reads two input files, faculty.txt and classes.txt. It prints each professor's class schedule and assigns office hours that never overlap their classes.
 
 How to compile and run (CoCalc terminal)
