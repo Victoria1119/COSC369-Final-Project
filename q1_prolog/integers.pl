@@ -53,6 +53,7 @@ sphenic(N) :-
 % no prime repeats, so both counts are the same
 square_free(N) :-
     different_primes(N, Count),
+    Count>0,
     all_primes(N, Count).
 
 classify(N, prime)       :- prime(N).
