@@ -79,19 +79,19 @@ cd q2_datalog
 
 **Requires:** run on an AWS EC2 Ubuntu 24.04 instance with:
 - SWI-Prolog 9.2 or newer:
-```
+
   sudo add-apt-repository ppa:swi-prolog/stable
   sudo apt install swi-prolog-nox
-```
+
 - `uv` (https://docs.astral.sh/uv/)
 - Popper: `git clone https://github.com/logic-and-learning-lab/Popper.git`
 
 **Run** (copy `popper_integers.py` into the Popper folder first):
-```
+
 cd ~/Popper
 uv python pin 3.14
 python3 popper_integers.py
-```
+
 
 The script writes Popper's input files (`bk.pl`, `bias.pl`, `exs.pl`) for
 prime_power, semiprime and sphenic, runs Popper on each, and tests the learned
@@ -102,19 +102,19 @@ support Python 3.15 yet, so Python 3.14 is pinned.
 
 **Requires:** `gcc`, `make`, Python 3 and SWI-Prolog
 
-```
+
 cd q5_midterm_qa
 make qa
-```
+
 
 This builds the midterm C program and static library, runs the schedule
 generator, then runs the Q&A system, which learns facts from the syllabus and
 class schedule, trains on `train_questions.txt`, and scores itself on
 `test_questions.txt` (20/21 correct). To ask your own questions:
 
-```
+
 cd final_q5
 python3 qa_system.py ask
-```
 
-See `q5_midterm_qa/final_q5/README.md` for details
+
+See q5_midterm_qa/README.md for additional details.
