@@ -98,10 +98,13 @@ prime_power, semiprime and sphenic, runs Popper on each, and tests the learned
 rule on 115 integers Popper never saw. Popper's ortools dependency does not
 support Python 3.15 yet, so Python 3.14 is pinned.
 
+The learned rules are evaluated on 115 integers that
+were not included as labeled training examples.
+
 ## Question 5 – Midterm revisited: professor schedule Q&A system
 
 **Requires:** `gcc`, `make`, Python 3 and SWI-Prolog
-
+pip install python-docx openpyxl
 
 cd q5_midterm_qa
 make qa
