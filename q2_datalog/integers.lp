@@ -38,7 +38,7 @@ prime(N) :- factor(N,_,1), not at_least_2_primes(N).
 
 prime_power(N) :- number(N), not at_least_2_primes(N).
 
-% two different primes (15 = 3x5) or one prime squared (49 = 7x7)
+% two different primes or one prime squared
 semiprime(N) :- at_least_2_primes(N), not at_least_3_primes(N), square_free(N).
 semiprime(N) :- factor(N,_,2), not at_least_2_primes(N).
 
