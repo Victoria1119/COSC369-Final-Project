@@ -100,6 +100,7 @@ support Python 3.15 yet, so Python 3.14 is pinned.
 
 The learned rules are evaluated on 115 integers that
 were not included as labeled training examples.
+The Prolog, Datalog, and Neo4j implementations evaluate all five classifications. The Popper implementation learns and evaluates three classifications: prime power, semiprime, and sphenic, as required by Question 4.
 
 ## Question 5 – Midterm revisited: professor schedule Q&A system
 
