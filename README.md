@@ -12,14 +12,12 @@ results can be compared:
 
 ## Repository structure
 
-| Folder | Contents |
-|---|---|
-| `q1_prolog/` | Question 1: Prolog classification (`integers.pl`) |
-| `q2_datalog/` | Question 2: Datalog classification (`integers.lp`, `run_datalog.py`) |
-| `q3_neo4j/` | Question 3: Neo4j graph and Cypher queries (`integers.cypher`) |
-| `q4_popper/` | Question 4: Popper learning the rules from examples (`popper_integers.py`) |
-| `q5_midterm_qa/` | Question 5: my midterm project plus the Q&A system in `final_q5/` |
-| `screenshots/` | Evidence that each implementation was run |
+q1_prolog/: Question 1: Prolog classification (`integers.pl`) 
+q2_datalog/: Question 2: Datalog classification (`integers.lp`, `run_datalog.py`) 
+q3_neo4j/: Question 3: Neo4j graph and Cypher queries (`integers.cypher`) 
+q4_popper: Question 4: Popper learning the rules from examples (`popper_integers.py`) 
+q5_midterm_qa: Question 5: my midterm project plus the Q&A system in `final_q5/` 
+
 
 ## Expected results (all four integer implementations)
 
