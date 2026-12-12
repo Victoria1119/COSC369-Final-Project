@@ -1,0 +1,6 @@
+Category,Integers
+Prime,[7]
+Prime Power,"[7, 16, 27, 49, 121]"
+Semiprime,"[15, 49, 77, 121]"
+Sphenic,"[30, 42, 66, 70, 105]"
+Square-free,"[7, 15, 30, 42, 66, 70, 77, 105]"

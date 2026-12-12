@@ -1,0 +1,16 @@
+Number,Factors,Categories
+7,7,"[Prime, Prime Power, Square-free]"
+12,2^2 * 3,[]
+15,3 * 5,"[Semiprime, Square-free]"
+16,2^4,[Prime Power]
+27,3^3,[Prime Power]
+30,2 * 3 * 5,"[Sphenic, Square-free]"
+36,2^2 * 3^2,[]
+42,2 * 3 * 7,"[Sphenic, Square-free]"
+49,7^2,"[Prime Power, Semiprime]"
+60,2^2 * 3 * 5,[]
+66,2 * 3 * 11,"[Sphenic, Square-free]"
+70,2 * 5 * 7,"[Sphenic, Square-free]"
+77,7 * 11,"[Semiprime, Square-free]"
+105,3 * 5 * 7,"[Sphenic, Square-free]"
+121,11^2,"[Prime Power, Semiprime]"
